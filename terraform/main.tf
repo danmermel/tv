@@ -1,6 +1,6 @@
 terraform {
   backend "s3" {
-    bucket = "grb-terraform-state"
+    bucket = "danmermel-terraform-state"
     key    = "tv/terraform.tfstate"
     region = "eu-west-1"
   }
